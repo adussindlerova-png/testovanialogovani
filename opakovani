@@ -1,0 +1,143 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Hodnocení\n",
+        "\n",
+        "1.   12 - 10,75\n",
+        "2.   10,75 - 8,50\n",
+        "3.   8,50 - 7,25\n",
+        "4.   7-25 - 6\n",
+        "5.   <6\n",
+        "\n",
+        "Hodnocení\n",
+        "\n",
+        "1.   15 - 13\n",
+        "2.   13 - 11,25\n",
+        "3.   11,25 - 9,25\n",
+        "4.   9,25 - 7,5\n",
+        "5.   <7,5\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "5vh-7NbSJuZW"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# 1\n",
+        "Vytvořte třídu Kniha, která obsahuje tyto atributy: (1 b)\n",
+        "\n",
+        "* Název\n",
+        "* Autor\n",
+        "* Žánr\n",
+        "* počet stran (přidejte omezení na vstupní hodnotu, která může být pouze INT)\n",
+        "\n",
+        "\n",
+        "a metody: (1b)\n",
+        "* get a set pro všechny atributy\n",
+        "* metodu ToString\n"
+      ],
+      "metadata": {
+        "id": "F9chZTFOuIl8"
+      }
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "on00b46uuGvH"
+      },
+      "outputs": [],
+      "source": [
+        "# TODO class Kniha"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# 2\n",
+        "Vytvořte třídu Knihovna, která obsahuje tyto atributy: (1b)\n",
+        "* nazev\n",
+        "* seznamKnih\n",
+        "* kapacitaKnih\n",
+        "\n",
+        "Vytvořte tyto metody: (1b + 2b)\n",
+        "\n",
+        "* get a set pro všechny atributy\n",
+        "* metodu pro přepis všech knih do stringu\n",
+        "* ToString\n",
+        "* přidání a odebrání knihy z knihovny (lze přidat a odebrat pouze knihy, které se tam vejdou nebo v knihovně ještě nejsou + zpětná vazba uživateli) (+2b)\n"
+      ],
+      "metadata": {
+        "id": "Y-Gm_JpHubwa"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#TODO class Knihovna"
+      ],
+      "metadata": {
+        "id": "h15OYgg0ubbb"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# 3\n",
+        "Zde proveďte tyto úkony s objekty tříd\n",
+        "* založte 5 knih (1b)\n",
+        "* Vypište všechny informace o knize ve formátu: (1b)\n",
+        "        Kniha Džunglí, Dobrovský, Dobrodružný, 365 stran\n",
+        "        Sparta, Havlíček, Historický, 253 stran....\n",
+        "* založte knihovnu, která bude mít na začátku svého vzniku pouze název a kapacitu knih = 3 (1b)\n",
+        "* vložte do knihovny 2 knihy (1b)\n",
+        "* vypište všechny knihy v knihovně (1b)\n",
+        "* vložte do knihovny další 2 knihy (1b)\n",
+        "* vypište vše o knihovně ve Formátu: (1b)\n",
+        "        V knihovně Městská knihovna je 2/4 knih. Jedná se o :\n",
+        "        Kniha Džunglí, Dobrovský, Dobrodružný, 365 stran\n",
+        "        Sparta, Havlíček, Historický, 253 stran....\n",
+        "* Vypište všechny knihy od jednoho autora --> vytvoř metodu (+1b)\n",
+        "* Zkuste odstranit knihu, která se v knihovně nenachází (+1b)"
+      ],
+      "metadata": {
+        "id": "hwoLjkeRu-03"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#TODO Použití objektů tříd"
+      ],
+      "metadata": {
+        "id": "Nl1gBqydv7Re"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
